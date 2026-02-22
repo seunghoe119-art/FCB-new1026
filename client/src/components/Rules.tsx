@@ -18,18 +18,18 @@ export default function Rules() {
             <div className="space-y-4">
               <div className="border-l-4 border-green-500 pl-4">
                 <h4 className="font-bold">정규 회원</h4>
-                <p className="text-gray-600">유지비 ₩5,000 / 월</p>
+                <p className="text-gray-600">회원비 ₩5,000 / 월</p>
+                <p className="text-gray-600">경기비 ₩5,000 / 참석횟수</p>
               </div>
               <div className="border-l-4 border-blue-500 pl-4">
                 <h4 className="font-bold">휴면 회원</h4>
                 <p className="text-gray-600">
-                  유지비 ₩5,000 / 월 <br />
-                  게스트비 7천원
+                  회원비 ₩5,000 / 월
                 </p>
               </div>
               <div className="border-l-4 border-accent pl-4">
                 <h4 className="font-bold">합격자 및 소방학교 교육생</h4>
-                <p className="text-gray-600">게스트비 8천원 무료</p>
+                <p className="text-gray-600">무료</p>
               </div>
             </div>
           </div>
