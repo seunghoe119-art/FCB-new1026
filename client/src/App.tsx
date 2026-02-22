@@ -50,19 +50,9 @@ function AppRouter() {
                     <RulesPage />
                   </PageTransition>
                 )} />
-                <Route path="/finance" component={() => (
-                  <PageTransition key="/finance">
-                    <FinancePage />
-                  </PageTransition>
-                )} />
                 <Route path="/contact" component={() => (
                   <PageTransition key="/contact">
                     <ContactPage />
-                  </PageTransition>
-                )} />
-                <Route path="/guest" component={() => (
-                  <PageTransition key="/guest">
-                    <GuestPage />
                   </PageTransition>
                 )} />
                 <Route path="/board" component={() => (
