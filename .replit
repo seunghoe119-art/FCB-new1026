@@ -39,3 +39,9 @@ args = "npm run dev"
 waitForPort = 5000
 
 [agent]
+
+[userenv]
+
+[userenv.shared]
+VITE_SUPABASE_URL = "https://lsouuswjfxgftpbxejvt.supabase.co"
+VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imxzb3V1c3dqZnhnZnRwYnhlanZ0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjYxMjE2NjcsImV4cCI6MjA4MTY5NzY2N30.Jp3rOLtRFJWIiylG20zQwJyQpvL0txiY9CQN4Dmpkfs"
